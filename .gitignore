@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+seeds/*.local.txt
+uploads/
+.server.pid
+
+# Local environment and private key files
+.env.local
+.env.*.local
+*.pem
+*.key
