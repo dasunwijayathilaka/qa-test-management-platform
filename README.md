@@ -1,49 +1,122 @@
-﻿# QA Test Management Platform
 
-A full-stack QA Test Management Platform built with React, TypeScript, Node.js, Express and PostgreSQL. It helps QA teams manage projects, test cases, test executions, defects and quality metrics through a responsive dashboard.
-
-**Portfolio Project 01 of 10**
-
-## Application Screenshots
+# QA Test Management Platform
 
 <p align="center">
-  <strong>QA Dashboard</strong><br>
-  <em>Live test coverage, pass rates, execution activity and defect metrics.</em>
+  <img src="docs/readme-assets/hero-3d.webp" alt="QA Test Management Platform — 3D illustrated showcase" width="100%" />
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/dashboard.png"
-       alt="QA Test Management Dashboard"
-       width="100%">
+  <strong>A full-stack quality assurance workspace for test planning, execution tracking, defect management, and actionable QA insights.</strong>
+</p>
+
+<p align="center">
+  <a href="#1-project-overview">Overview</a> &nbsp;•&nbsp;
+  <a href="#2-features">Features</a> &nbsp;•&nbsp;
+  <a href="#3-technology-stack">Tech Stack</a> &nbsp;•&nbsp;
+  <a href="#6-installation-and-setup">Get Started</a> &nbsp;•&nbsp;
+  <a href="#10-running-tests">Testing</a> &nbsp;•&nbsp;
+  <a href="#12-security-considerations">Security</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Portfolio-Project%2001%20of%2010-7c3aed?style=for-the-badge" alt="Portfolio Project 01 of 10" />
+  <img src="https://img.shields.io/badge/React-19-149eca?style=for-the-badge&logo=react&logoColor=white" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-24-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js 24" />
+  <img src="https://img.shields.io/badge/Express-5-111827?style=for-the-badge&logo=express&logoColor=white" alt="Express 5" />
+  <img src="https://img.shields.io/badge/PostgreSQL-16-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL 16" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Vitest-5-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest 5" />
+  <img src="https://img.shields.io/badge/Supertest-API%20Testing-4b5563?style=flat-square" alt="Supertest API Testing" />
+  <img src="https://img.shields.io/badge/Playwright-Browser%20Verification-2ead33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Zod-Validation-3e67b1?style=flat-square" alt="Zod" />
+</p>
+
+---
+
+## Product Showcase
+
+A visual tour of the application: from a live QA dashboard to project organization, test-case management, and test execution records.
+
+### 01 · Dashboard & Quality Insights
+
+<p align="center">
+  <img src="docs/readme-assets/dashboard-3d.webp" alt="3D styled QA dashboard and quality analytics poster" width="100%" />
+</p>
+
+The dashboard summarizes coverage, pass rates, recent execution activity, and open defect information using data from the application.
+
+### 02 · Projects & Test Cases
+
+<p align="center">
+  <img src="docs/readme-assets/projects-cases-3d.webp" alt="3D styled project and test-case management poster" width="100%" />
+</p>
+
+Organize test cases by project, module, and category; filter cases by priority and status; and track execution outcomes.
+
+### 03 · Execution Workflow & Run History
+
+<p align="center">
+  <img src="docs/readme-assets/execution-workflow-3d.webp" alt="3D styled execution workflow and run history poster" width="100%" />
+</p>
+
+Capture execution results, builds and notes; preserve test-run history; and connect defects to failed executions.
+
+> **Visual accuracy:** The four 3D graphics are artistically enhanced presentation compositions inspired by local demonstration screens. Some decorative UI elements, text, and numbers are illustrative rather than exact application screenshots or verified performance metrics. The authentic UI captures below show the actual local application.
+
+### Actual Application Screenshots
+
+<p align="center">
+  <strong>Real QA Dashboard</strong>
+</p>
+
+<p align="center">
+  <img src="docs/readme-assets/actual-dashboard.webp" alt="Actual local QA Dashboard showing test case statistics and quality charts" width="100%" />
 </p>
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <h3>Project Management</h3>
-      <p>Organize projects and monitor test cases and open defects.</p>
-      <img src="docs/screenshots/projects.png"
-           alt="Project Management"
-           width="100%">
+    <td align="center" width="50%">
+      <strong>Project Management</strong><br />
+      <img src="docs/readme-assets/actual-projects.webp" alt="Actual projects list" width="100%" />
     </td>
-    <td width="50%" align="center">
-      <h3>Defect Tracking</h3>
-      <p>Track defect severity, status, assignees and linked test runs.</p>
-      <img src="docs/screenshots/defects.png"
-           alt="Defect Tracking"
-           width="100%">
+    <td align="center" width="50%">
+      <strong>Test Case Catalog</strong><br />
+      <img src="docs/readme-assets/actual-test-cases.webp" alt="Actual WebShop Regression Suite test cases" width="100%" />
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
-      <h3>User & Role Management</h3>
-      <p>Manage users, account status and application roles.</p>
-      <img src="docs/screenshots/users.png"
-           alt="User and Role Management"
-           width="85%">
+    <td align="center" width="50%">
+      <strong>Test Execution & History</strong><br />
+      <img src="docs/readme-assets/actual-test-execution.webp" alt="Actual test execution form and execution history" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Sign In</strong><br />
+      <img src="docs/readme-assets/actual-login.webp" alt="Actual sign-in screen with empty fields" width="100%" />
     </td>
   </tr>
 </table>
+
+*Screenshots feature synthetic local demonstration data. The application is not advertised as a publicly deployed service.*
+
+---
+
+## At a Glance
+
+| Capability | What it provides |
+| :--- | :--- |
+| **Centralized QA workspace** | Projects, modules, categories, test cases, and execution history |
+| **Result tracking** | Pass, fail, blocked, and not-run statuses with linked defects |
+| **Quality visibility** | Coverage, pass-rate, execution-activity, and defect breakdowns |
+| **Role-based security** | Admin, QA lead, and tester roles with server-side authorization |
+| **Backend validation** | Express API, Zod input validation, and PostgreSQL persistence |
+| **QA verification** | Vitest + Supertest and Playwright-based browser verification |
+
+### Documentation Index
+
+[**Setup**](#6-installation-and-setup) · [**Environment**](#7-environment-configuration) · [**Run Locally**](#9-running-the-application) · [**Tests**](#10-running-tests) · [**API Docs**](#11-api-documentation) · [**Security**](#12-security-considerations) · [**Results**](#13-qa-test-results) · [**Known Issues**](#14-known-issues-and-limitations)
 
 ---
 
@@ -58,6 +131,7 @@ The application includes authentication, role-based access control, server-side 
 ## 2. Features
 
 ### Authentication and Authorization
+
 - Server-side session authentication.
 - Password hashing using Node.js cryptography.
 - HTTP-only session cookies.
@@ -66,11 +140,13 @@ The application includes authentication, role-based access control, server-side 
 - Server-side authorization checks.
 
 ### Project Management
+
 - Create, view, update and manage projects.
 - Organize modules and categories.
 - Search and paginate project-related records.
 
 ### Test Case Management
+
 - Create, view and update test cases.
 - Set test priority and test type.
 - Define test steps.
@@ -78,12 +154,14 @@ The application includes authentication, role-based access control, server-side 
 - Apply deletion restrictions where historical records exist.
 
 ### Test Execution Management
+
 - Record test execution results.
 - Supported statuses: `pass`, `fail`, `blocked` and `not_run`.
 - Maintain execution history.
 - Link failed executions to related defects.
 
 ### Defect Management
+
 - Create and manage defects.
 - Generate project-specific defect keys, such as `SHOP-1`.
 - Track defect severity and lifecycle status.
@@ -92,6 +170,7 @@ The application includes authentication, role-based access control, server-side 
 - Enforce same-project relationship rules.
 
 ### Dashboard and Reporting
+
 - Test coverage metrics.
 - Pass-rate metrics.
 - Per-module breakdowns.
@@ -100,6 +179,7 @@ The application includes authentication, role-based access control, server-side 
 - Recent execution information.
 
 ### User Interface
+
 - Responsive React dashboard.
 - Loading, empty and error states.
 - Keyboard-accessible interface.
@@ -333,17 +413,13 @@ The test suite uses Vitest and Supertest and requires a separately configured Po
 
 Additional test information and results are documented in:
 
-- `docs/test-plan.md`
-- `docs/test-cases.md`
-- `docs/test-results.md`
+- [Test Plan](docs/test-plan.md)
+- [Test Cases](docs/test-cases.md)
+- [Test Results](docs/test-results.md)
 
 ## 11. API Documentation
 
-API documentation is available in:
-
-```text
-docs/api.md
-```
+API documentation is available in [docs/api.md](docs/api.md).
 
 It contains endpoint information, request and response examples, status codes and error response formats.
 
@@ -387,35 +463,25 @@ Implemented security measures include:
 - Review dependency security advisories.
 - Use secure configuration for production deployments.
 
-See `docs/security.md` for additional security documentation.
+See [Security Documentation](docs/security.md) for additional security documentation.
 
 ## 13. QA Test Results
 
 Testing documentation is maintained separately in:
 
-```text
-docs/test-results.md
-docs/test-cases.md
-docs/test-plan.md
-```
+- [Test Results](docs/test-results.md)
+- [Test Cases](docs/test-cases.md)
+- [Test Plan](docs/test-plan.md)
 
 These documents contain test cases, execution results and verification details.
 
-Application screenshots, where available, are stored in:
-
-```text
-docs/screenshots/
-```
+Original project screenshots are stored in `docs/screenshots/`. This README also includes optimized presentation assets in `docs/readme-assets/`.
 
 Refer to the documentation for the latest recorded test results.
 
 ## 14. Known Issues and Limitations
 
-Known issues and current limitations are documented in:
-
-```text
-docs/known-issues.md
-```
+Known issues and current limitations are documented in [docs/known-issues.md](docs/known-issues.md).
 
 Review this document before using the application in a production environment.
 
@@ -440,6 +506,6 @@ Check the repository's license information before redistributing or reusing the 
 
 ---
 
-**Project:** QA Test Management Platform
-**Portfolio:** Project 01 of 10
+**Project:** QA Test Management Platform  
+**Portfolio:** Project 01 of 10  
 **Developer:** Dasun Wijayathilaka
